@@ -86,7 +86,7 @@ mise run lint
 mise run format
 ```
 
-`mise run lint` checks GitHub Actions with jactionlint's correctness profile and
+`mise run lint` checks GitHub Actions with arbitre's correctness profile and
 shell scripts with ShellCheck and shfmt. `mise run format` applies shell formatting.
 The lint workflow runs these checks for shell script, mise configuration, and
 workflow changes. Run `mise tasks` to list available tasks.
